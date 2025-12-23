@@ -2,7 +2,7 @@
 
 A VS Code extension that replaces the default Markdown preview with the _Retro Synth Matrix_ theme from the [**Retro Synth Dark** themes](https://github.com/buckedunicorn/retro-synth-dark).
 
-![Preview](./assets/preview.png)
+![Preview](./assets/screenshot.png)
 
 ## Acknowledgments
 
