@@ -1,0 +1,49 @@
+{
+  "name": "markdown-retro-synth-matrix",
+  "version": "0.1.0",
+  "displayName": "Retro Synth Matrix Markdown Preview",
+  "description": "Replaces VS Code's markdown preview with a cyberpunk Matrix-inspired theme",
+  "keywords": [
+    "markdown",
+    "markdown style",
+    "github",
+    "github markdown",
+    "style",
+    "dark",
+    "matrix",
+    "cyberpunk",
+    "retro",
+    "synth"
+  ],
+  "private": true,
+  "icon": "logo.png",
+  "publisher": "boneskull",
+  "license": "BlueOak-1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/boneskull/markdown-retro-synth-matrix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boneskull/markdown-retro-synth-matrix/issues"
+  },
+  "engines": {
+    "vscode": "^1.51.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "contributes": {
+    "markdown.previewStyles": [
+      "./style.css"
+    ]
+  },
+  "devDependencies": {
+    "github-markdown-css": "^5.0.0",
+    "prettier": "^3.7.4"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "vscode:prepublish": "npm run build"
+  }
+}

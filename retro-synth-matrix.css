@@ -1,0 +1,511 @@
+/*!
+ * Theme: Retro Synth Matrix
+ * Description: Cyberpunk matrix theme for VS Code markdown preview
+ * Based on: buckedunicorn.retro-synth-dark color scheme
+ * Author: boneskull
+ * Updated: 2025-12-22
+ */
+
+/* ==========================================================================
+   Base / Body Overrides
+   ========================================================================== */
+
+body {
+  color: #00ff41;
+  background-color: #000000;
+}
+
+/* ==========================================================================
+   Typography - Headings
+   ========================================================================== */
+
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  color: #ff33cc;
+  font-weight: 700;
+}
+
+body h1 {
+  border-bottom-color: #ff00ff;
+}
+
+body h2 {
+  border-bottom-color: #ff00ff;
+}
+
+body h6 {
+  color: #cc00cc;
+}
+
+/* ==========================================================================
+   Typography - Text Elements
+   ========================================================================== */
+
+body b,
+body strong {
+  color: #00ff41;
+  font-weight: 700;
+}
+
+body mark {
+  background-color: #ff00ff;
+  color: #000000;
+}
+
+body blockquote {
+  color: #00cccc;
+  border-left-color: #ff00ff;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   Links
+   ========================================================================== */
+
+body a {
+  color: #00ffff;
+}
+
+/* ==========================================================================
+   Code Elements
+   ========================================================================== */
+
+body code,
+body tt {
+  background-color: #0a0a0a;
+  border: 1px solid #330033;
+}
+
+body kbd {
+  color: #00ff41;
+  background-color: #0a0a0a;
+  border-color: #ff00ff;
+  border-bottom-color: #cc00cc;
+  box-shadow: inset 0 -1px 0 #330033;
+}
+
+body .highlight pre,
+body pre {
+  color: #00ff41;
+  background-color: #000000;
+  border: 1px solid #330033;
+}
+
+/* ==========================================================================
+   Tables
+   ========================================================================== */
+
+body table th {
+  color: #ff33cc;
+  font-weight: 700;
+}
+
+body table td,
+body table th {
+  border-color: #ff00ff;
+}
+
+body table tr {
+  background-color: #000000;
+  border-top-color: #ff00ff;
+}
+
+body table tr:nth-child(2n) {
+  background-color: #0a0a0a;
+}
+
+/* ==========================================================================
+   Horizontal Rules / Dividers
+   ========================================================================== */
+
+body hr {
+  background-color: #330033;
+  border-bottom-color: #ff00ff;
+}
+
+/* ==========================================================================
+   Definition Lists
+   ========================================================================== */
+
+body dl dt {
+  color: #ff33cc;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Footnotes
+   ========================================================================== */
+
+body .footnotes {
+  color: #808080;
+  border-top-color: #ff00ff;
+}
+
+body .footnotes li:target::before {
+  border-color: #ff00ff;
+}
+
+body .footnotes li:target {
+  color: #00ff41;
+}
+
+/* ==========================================================================
+   Misc Elements
+   ========================================================================== */
+
+body .absent {
+  color: #ff0066;
+}
+
+body span.frame > span {
+  border-color: #ff00ff;
+}
+
+body span.frame span span {
+  color: #00ff41;
+}
+
+body .octicon-link {
+  color: #ff00ff;
+}
+
+body ::placeholder {
+  color: #ff00ff;
+  opacity: 0.6;
+}
+
+/* ==========================================================================
+   Focus States
+   ========================================================================== */
+
+body [role=button]:focus,
+body a:focus,
+body input[type=checkbox]:focus,
+body input[type=radio]:focus {
+  outline-color: #ff00ff;
+}
+
+body [role=button]:focus-visible,
+body a:focus-visible,
+body input[type=checkbox]:focus-visible,
+body input[type=radio]:focus-visible {
+  outline-color: #ff00ff;
+}
+
+/* ==========================================================================
+   Markdown Alerts
+   ========================================================================== */
+
+body .markdown-alert {
+  border-left-color: #ff00ff;
+}
+
+body .markdown-alert.markdown-alert-note {
+  border-left-color: #00aaff;
+}
+
+body .markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: #00aaff;
+}
+
+body .markdown-alert.markdown-alert-important {
+  border-left-color: #ff00ff;
+}
+
+body .markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: #ff00ff;
+}
+
+body .markdown-alert.markdown-alert-warning {
+  border-left-color: #ffcc00;
+}
+
+body .markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: #ffcc00;
+}
+
+body .markdown-alert.markdown-alert-tip {
+  border-left-color: #00ff41;
+}
+
+body .markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: #00ff41;
+}
+
+body .markdown-alert.markdown-alert-caution {
+  border-left-color: #ff0066;
+}
+
+body .markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: #ff0066;
+}
+
+/* ==========================================================================
+   GitHub .pl-* Syntax Highlighting (for GitHub-flavored markdown)
+   ========================================================================== */
+
+body .pl-c {
+  color: #808080;
+  font-style: italic;
+}
+
+body .pl-c1,
+body .pl-s .pl-v {
+  color: #ff9933;
+}
+
+body .pl-e,
+body .pl-en {
+  color: #00aaff;
+}
+
+body .pl-s .pl-s1,
+body .pl-smi {
+  color: #00ff41;
+}
+
+body .pl-ent {
+  color: #ff33cc;
+}
+
+body .pl-k {
+  color: #ff33cc;
+}
+
+body .pl-pds,
+body .pl-s,
+body .pl-s .pl-pse .pl-s1,
+body .pl-sr,
+body .pl-sr .pl-cce,
+body .pl-sr .pl-sra,
+body .pl-sr .pl-sre {
+  color: #00ffff;
+}
+
+body .pl-smw,
+body .pl-v {
+  color: #ffcc00;
+}
+
+body .pl-bu {
+  color: #ff0066;
+}
+
+body .pl-ii {
+  color: #000000;
+  background-color: #ff0066;
+}
+
+body .pl-c2 {
+  color: #000000;
+  background-color: #ff0066;
+}
+
+body .pl-sr .pl-cce {
+  font-weight: 700;
+  color: #ff9933;
+}
+
+body .pl-ml {
+  color: #ffcc00;
+}
+
+body .pl-mh,
+body .pl-mh .pl-en,
+body .pl-ms {
+  font-weight: 700;
+  color: #ff33cc;
+}
+
+body .pl-mi {
+  font-style: italic;
+  color: #00ffff;
+}
+
+body .pl-mb {
+  font-weight: 700;
+  color: #00ff41;
+}
+
+body .pl-md {
+  color: #ff0066;
+  background-color: #330011;
+}
+
+body .pl-mi1 {
+  color: #00ff41;
+  background-color: #003300;
+}
+
+body .pl-mc {
+  color: #ffcc00;
+  background-color: #332200;
+}
+
+body .pl-mi2 {
+  color: #00ffff;
+  background-color: #003333;
+}
+
+body .pl-mdr {
+  font-weight: 700;
+  color: #00aaff;
+}
+
+body .pl-ba {
+  color: #808080;
+}
+
+body .pl-sg {
+  color: #666666;
+}
+
+body .pl-corl {
+  text-decoration: underline;
+  color: #00ffff;
+}
+
+/* ==========================================================================
+   Highlight.js Syntax Highlighting
+   ========================================================================== */
+
+.hljs {
+  color: #00ff41;
+  background: #000000;
+}
+
+.hljs-doctag,
+.hljs-keyword,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-variable.language_ {
+  color: #ff33cc;
+}
+
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__ {
+  color: #ffcc00;
+}
+
+.hljs-title.function_ {
+  color: #00aaff;
+}
+
+.hljs-attr,
+.hljs-attribute {
+  color: #33cccc;
+}
+
+.hljs-literal {
+  color: #ff9933;
+}
+
+.hljs-number {
+  color: #ff9933;
+}
+
+.hljs-operator {
+  color: #ff66ff;
+}
+
+.hljs-variable,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id,
+.hljs-meta {
+  color: #00ff41;
+}
+
+.hljs-regexp {
+  color: #ff9933;
+}
+
+.hljs-string,
+.hljs-meta .hljs-string {
+  color: #00ffff;
+}
+
+.hljs-built_in,
+.hljs-symbol {
+  color: #ffcc00;
+}
+
+.hljs-comment,
+.hljs-code,
+.hljs-formula {
+  color: #808080;
+  font-style: italic;
+}
+
+.hljs-name,
+.hljs-selector-tag {
+  color: #ff33cc;
+}
+
+.hljs-quote,
+.hljs-selector-pseudo {
+  color: #00cccc;
+  font-style: italic;
+}
+
+.hljs-subst {
+  color: #00ff41;
+}
+
+.hljs-section {
+  color: #ff33cc;
+}
+
+.hljs-bullet {
+  color: #ff33cc;
+}
+
+.hljs-emphasis {
+  color: #00ffff;
+  font-style: italic;
+}
+
+.hljs-strong {
+  color: #00ff41;
+}
+
+.hljs-addition {
+  color: #00ff41;
+  background-color: #003300;
+}
+
+.hljs-deletion {
+  color: #ff0066;
+  background-color: #330011;
+}
+
+.hljs-property {
+  color: #33cccc;
+}
+
+.hljs-punctuation {
+  color: #ff66ff;
+}
+
+.hljs-params {
+  color: #00ff41;
+  font-style: italic;
+}
+
+.hljs-char.escape_,
+.hljs-link {
+  color: #00ffff;
+}
+
+.hljs-tag {
+  color: #ff33cc;
+}
+
+

@@ -1,0 +1,8 @@
+node_modules/
+.vscode/**
+.gitignore
+package-lock.json
+example.md
+build.js
+*.css
+!style.css
